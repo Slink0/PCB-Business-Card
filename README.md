@@ -3,7 +3,7 @@
 A custom PCB business card built around an ultra-low-power **STM32L432KCUx** microcontroller. It drives an **8x8 LED matrix** through shift registers and multiplexing to show animations and run small custom programs, which you interact with through **4 buttons**.
  
 <!-- Add a photo of the card here -->
-<!-- ![PCB business card](docs/images/card.jpg) -->
+<!-- ![PCB business card](docs/images/3d_front.png)  -->
  
 ## Features
  
@@ -23,36 +23,34 @@ The STM32 sends data out to a chain of shift registers, which expand a few GPIO 
 | --- | --- |
 | Microcontroller | STM32L432KCUx |
 | Display | 8x8 LED matrix |
-| LED driver | Shift registers (multiplexed) |
+| LED driver | 74AHC595 Shift register |
 | Input | 4 push buttons |
  
 <!-- Fill in the shift register part number, power source, and board dimensions -->
  
 ## Repository Structure
  
-<!-- Update to match your repo -->
 ```
 ├── hardware/   # Schematic, PCB layout, and Gerber files
 ├── firmware/   # STM32 source code
 └── docs/       # Images and extra documentation
 ```
+<!-- ## Getting Started -->
  
-## Getting Started
- 
-### Building the Firmware
+<!-- ### Building the Firmware -->
  
 <!-- Describe your toolchain, e.g. STM32CubeIDE or arm-none-eabi-gcc + make -->
  
-### Flashing
+<!-- ### Flashing -->
  
 <!-- Describe how to program the board, e.g. ST-Link over SWD -->
  
-## Adding Your Own Programs
+<!-- ## Adding Your Own Programs -->
  
 <!-- Explain how to write a new animation or program and hook it up to the buttons -->
  
-## License
+<!-- ## License -->
  
-<!-- Add your license, e.g. MIT -->
+<!-- Add your license, e.g. MIT --> -->
  
 

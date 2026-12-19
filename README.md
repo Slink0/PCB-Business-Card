@@ -3,7 +3,19 @@
 A custom PCB business card built around an ultra-low-power **STM32L432KCUx** microcontroller. It drives an **8x8 LED matrix** through shift registers and multiplexing to show animations and run small custom programs, which you interact with through **4 buttons**.
  
 <!-- Add a photo of the card here -->
-<!-- ![PCB business card](docs/images/3d_front.png)  -->
+<p align="center">
+  <img src="docs/images/3d_front.png" alt="Front" width="45%">
+  <img src="docs/images/3d_back.png" alt="Back" width="45%">
+</p>
+<!-- ![PCB business card front](docs/images/3d_front.png)
+![PCB business card back](docs/images/3d_back.png) -->
+<p align="center">
+  <img src="docs/images/schematic_image.png" alt="Schematic" width="500">
+</p>
+<p align="center">
+  <img src="docs/images/layout_full.png" alt="Layout" width="500">
+</p>
+
  
 ## Features
  
